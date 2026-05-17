@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/karanmody/**)",
+      "Read(//Users/karanmody/.nvm/versions/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(command -v brew)",
+      "Bash(brew install *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx expo *)",
+      "Bash(git --version)",
+      "Bash(command -v gh)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.name=KaranM26 -c user.email=modykaran079@gmail.com commit -q -m ' *)"
+    ]
+  }
+}
